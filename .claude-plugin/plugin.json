@@ -1,6 +1,6 @@
 {
   "name": "firecrawl-lean",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Web scraping, search, crawling, and browser interaction via Firecrawl CLI.",
   "author": {
     "name": "Alessandro Smedile"

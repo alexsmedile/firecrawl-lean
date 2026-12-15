@@ -1,0 +1,17 @@
+{
+  "name": "firecrawl-lean",
+  "displayName": "Firecrawl Lean",
+  "version": "1.1.0",
+  "description": "Token-efficient Firecrawl CLI skill for web search, scraping, mapping, crawling, and browser interaction — one lean skill instead of five.",
+  "author": {
+    "name": "Alessandro Smedile",
+    "url": "https://github.com/alexsmedile"
+  },
+  "homepage": "https://github.com/alexsmedile/firecrawl-lean",
+  "repository": "https://github.com/alexsmedile/firecrawl-lean",
+  "suggestedPrompts": [
+    "Search the web with Firecrawl and save results to .firecrawl/",
+    "Scrape this JS-heavy URL as clean markdown",
+    "Map all documentation URLs on this site"
+  ]
+}

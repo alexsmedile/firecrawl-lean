@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Web scraping, search, crawling, and browser interaction via Firecrawl CLI.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "firecrawl-lean",
       "source": "./",
       "description": "Web scraping, search, crawling, and browser interaction via Firecrawl CLI.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Alessandro Smedile"
       },
